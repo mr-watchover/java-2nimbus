@@ -1,0 +1,11 @@
+CREATE DATABASE bankdb;
+USE bankdb;
+
+CREATE TABLE account (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(50),
+    balance DOUBLE
+);
+
+--sample data
+INSERT INTO account (name, balance) VALUES ('Ravi', 10000), ('Amit', 8000);
